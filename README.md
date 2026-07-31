@@ -1,74 +1,71 @@
-# React + TypeScript + Vite
+# 💰 Personal Budget Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi pencatat keuangan pribadi untuk membantu memantau pemasukan, pengeluaran, dan sisa anggaran secara real-time. Dibangun dengan React, TypeScript, dan Vite.
 
-Currently, two official plugins are available:
+## ✨ Fitur
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 📊 Catat transaksi pemasukan & pengeluaran
+- 🗂️ Kategorisasi transaksi (misal: makanan, transportasi, tagihan, dll)
+- 💵 Ringkasan saldo dan total pengeluaran
+- 📅 Riwayat transaksi berdasarkan tanggal
+- ⚡ Performa cepat dengan Vite + HMR (Hot Module Replacement)
 
-## React Compiler
+> Sesuaikan daftar fitur di atas dengan apa yang sudah/akan kamu implementasikan.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **React** — library UI
+- **TypeScript** — type safety
+- **Vite** — build tool & dev server
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Instalasi & Menjalankan Project
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Clone repository:
+```bash
+git clone https://github.com/username/personal-budget-tracker-container.git
+cd personal-budget-tracker-container
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Install dependencies:
+```bash
+npm install
 ```
-# personal-budget-tracker-container
+
+Jalankan development server:
+```bash
+npm run dev
+```
+
+Buka `http://localhost:5173` di browser.
+
+Build untuk production:
+```bash
+npm run build
+```
+
+Preview hasil build:
+```bash
+npm run preview
+```
+
+## 📁 Struktur Project
+
+```
+src/
+├── components/     # Komponen UI (form, list transaksi, dll)
+├── pages/          # Halaman utama aplikasi
+├── hooks/          # Custom hooks
+├── types/          # Type definitions TypeScript
+├── utils/          # Fungsi bantu (format currency, tanggal, dll)
+└── App.tsx         # Root component
+```
+
+> Sesuaikan struktur di atas dengan struktur folder project kamu yang sebenarnya.
+
+## 🧑‍💻 Kontribusi
+
+Pull request dipersilakan. Untuk perubahan besar, buka issue terlebih dahulu untuk mendiskusikan apa yang ingin diubah.
+
+## 📄 Lisensi
+
+[MIT](LICENSE)
